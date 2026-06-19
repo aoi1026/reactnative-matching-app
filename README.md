@@ -202,28 +202,6 @@ npm run typecheck
 
 ---
 
-## 🔌 実運用に向けた拡張ポイント
-
-現状はフロントエンド完結のデモ（モックデータ・インメモリ状態）です。次の差し替えで本番化できます。
-
-- `src/data/*` のモック → REST/GraphQL API クライアント
-- `src/store/AppStore.tsx` → 永続化（AsyncStorage / SecureStore）＋ サーバ同期
-- 認証（サインイン/サインアップ）、問い合わせ・応募の実送信
-- プッシュ通知（expo-notifications）、地図表示（react-native-maps）、画像アップロード、チャット相談
-
----
-
-## ✅ 品質チェック（検証済み）
-
-| チェック | 結果 |
-|----------|------|
-| `tsc --noEmit`（型チェック） | ✅ エラー 0 |
-| `npx expo-doctor` | ✅ 18/18 checks passed |
-| `npx expo export`（Metro バンドル） | ✅ 成功（全ルート・全 import の解決を確認） |
-| 実機（Web ビルド）動作確認 | ✅ 全画面・診断フローの動作をスクリーンショットで確認 |
-
----
-
 ## ©️ 著作権 / Copyright
 
 本プロジェクトの著作権は **aoi-webstudio** に帰属します。
